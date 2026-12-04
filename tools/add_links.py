@@ -9,6 +9,10 @@
 """
 import re, sys
 
+# Windows 下 stdio 默认 GBK，正文含 IAST 变音符号时会编码失败
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
 NOTE_SEC = ("### 名物注", "### 校注", "### 译者附识")
 
 def split_sections(lines):
