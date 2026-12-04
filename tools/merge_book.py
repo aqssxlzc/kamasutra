@@ -17,7 +17,9 @@ TOOLS = os.path.join(ROOT, "tools")
 
 def add_links(path, cid):
     r = subprocess.run([sys.executable, os.path.join(TOOLS, "add_links.py"), path, cid],
-                       capture_output=True, text=True, check=True)
+                       capture_output=True, text=True, check=True,
+                       encoding="utf-8",
+                       env={**os.environ, "PYTHONIOENCODING": "utf-8"})
     return r.stdout
 
 out = []

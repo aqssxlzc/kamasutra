@@ -4,6 +4,8 @@
 
 **在线阅读：<https://aqssxlzc.github.io/kamasutra/>**
 
+**下载 EPUB**：<https://github.com/aqssxlzc/kamasutra/releases/latest>（当前发行版 `v.1.0.0-20261205`）
+
 ## 内容
 
 全书三十六个章次，依七篇顺序连续编号为 No. 1–36，每章一个页面，可自目录或前后导航阅读：
