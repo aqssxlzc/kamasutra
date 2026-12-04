@@ -1,0 +1,254 @@
+[
+ {
+  "id": "01-01",
+  "book": 1,
+  "chapter": 1,
+  "sutras": 24,
+  "burton_bytes": 535
+ },
+ {
+  "id": "01-02",
+  "book": 1,
+  "chapter": 2,
+  "sutras": 39,
+  "burton_bytes": 9118
+ },
+ {
+  "id": "01-03",
+  "book": 1,
+  "chapter": 3,
+  "sutras": 22,
+  "burton_bytes": 8629
+ },
+ {
+  "id": "01-04",
+  "book": 1,
+  "chapter": 4,
+  "sutras": 40,
+  "burton_bytes": 12995
+ },
+ {
+  "id": "01-05",
+  "book": 1,
+  "chapter": 5,
+  "sutras": 40,
+  "burton_bytes": 8774
+ },
+ {
+  "id": "02-01",
+  "book": 2,
+  "chapter": 1,
+  "sutras": 44,
+  "burton_bytes": 12800
+ },
+ {
+  "id": "02-02",
+  "book": 2,
+  "chapter": 2,
+  "sutras": 30,
+  "burton_bytes": 6222
+ },
+ {
+  "id": "02-03",
+  "book": 2,
+  "chapter": 3,
+  "sutras": 32,
+  "burton_bytes": 6211
+ },
+ {
+  "id": "02-04",
+  "book": 2,
+  "chapter": 4,
+  "sutras": 31,
+  "burton_bytes": 5478
+ },
+ {
+  "id": "02-05",
+  "book": 2,
+  "chapter": 5,
+  "sutras": 43,
+  "burton_bytes": 6459
+ },
+ {
+  "id": "02-06",
+  "book": 2,
+  "chapter": 6,
+  "sutras": 52,
+  "burton_bytes": 6657
+ },
+ {
+  "id": "02-07",
+  "book": 2,
+  "chapter": 7,
+  "sutras": 37,
+  "burton_bytes": 6157
+ },
+ {
+  "id": "02-08",
+  "book": 2,
+  "chapter": 8,
+  "sutras": 41,
+  "burton_bytes": 5900
+ },
+ {
+  "id": "02-09",
+  "book": 2,
+  "chapter": 9,
+  "sutras": 45,
+  "burton_bytes": 8132
+ },
+ {
+  "id": "02-10",
+  "book": 2,
+  "chapter": 10,
+  "sutras": 42,
+  "burton_bytes": 7230
+ },
+ {
+  "id": "03-01",
+  "book": 3,
+  "chapter": 1,
+  "sutras": 25,
+  "burton_bytes": 6666
+ },
+ {
+  "id": "03-02",
+  "book": 3,
+  "chapter": 2,
+  "sutras": 34,
+  "burton_bytes": 7453
+ },
+ {
+  "id": "03-03",
+  "book": 3,
+  "chapter": 3,
+  "sutras": 32,
+  "burton_bytes": 7490
+ },
+ {
+  "id": "03-04",
+  "book": 3,
+  "chapter": 4,
+  "sutras": 56,
+  "burton_bytes": 8275
+ },
+ {
+  "id": "03-05",
+  "book": 3,
+  "chapter": 5,
+  "sutras": 31,
+  "burton_bytes": 6941
+ },
+ {
+  "id": "04-01",
+  "book": 4,
+  "chapter": 1,
+  "sutras": 50,
+  "burton_bytes": 8883
+ },
+ {
+  "id": "04-02",
+  "book": 4,
+  "chapter": 2,
+  "sutras": 76,
+  "burton_bytes": 12191
+ },
+ {
+  "id": "05-01",
+  "book": 5,
+  "chapter": 1,
+  "sutras": 57,
+  "burton_bytes": 8395
+ },
+ {
+  "id": "05-02",
+  "book": 5,
+  "chapter": 2,
+  "sutras": 29,
+  "burton_bytes": 6879
+ },
+ {
+  "id": "05-03",
+  "book": 5,
+  "chapter": 3,
+  "sutras": 30,
+  "burton_bytes": 4843
+ },
+ {
+  "id": "05-04",
+  "book": 5,
+  "chapter": 4,
+  "sutras": 68,
+  "burton_bytes": 13416
+ },
+ {
+  "id": "05-05",
+  "book": 5,
+  "chapter": 5,
+  "sutras": 38,
+  "burton_bytes": 8955
+ },
+ {
+  "id": "05-06",
+  "book": 5,
+  "chapter": 6,
+  "sutras": 53,
+  "burton_bytes": 9688
+ },
+ {
+  "id": "06-01",
+  "book": 6,
+  "chapter": 1,
+  "sutras": 33,
+  "burton_bytes": 8784
+ },
+ {
+  "id": "06-02",
+  "book": 6,
+  "chapter": 2,
+  "sutras": 77,
+  "burton_bytes": 8053
+ },
+ {
+  "id": "06-03",
+  "book": 6,
+  "chapter": 3,
+  "sutras": 46,
+  "burton_bytes": 7863
+ },
+ {
+  "id": "06-04",
+  "book": 6,
+  "chapter": 4,
+  "sutras": 44,
+  "burton_bytes": 7875
+ },
+ {
+  "id": "06-05",
+  "book": 6,
+  "chapter": 5,
+  "sutras": 39,
+  "burton_bytes": 7917
+ },
+ {
+  "id": "06-06",
+  "book": 6,
+  "chapter": 6,
+  "sutras": 61,
+  "burton_bytes": 11116
+ },
+ {
+  "id": "07-01",
+  "book": 7,
+  "chapter": 1,
+  "sutras": 52,
+  "burton_bytes": 10958
+ },
+ {
+  "id": "07-02",
+  "book": 7,
+  "chapter": 2,
+  "sutras": 59,
+  "burton_bytes": 9974
+ }
+]

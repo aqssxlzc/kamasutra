@@ -1,0 +1,31 @@
+/* 中文字体多不含天城体与梵文转写的变音符（MiSans 系缺 ṛ ṣ ṭ ḍ ṃ ḥ ṇ ṅ），
+   故随书嵌入两款字体，只在需要的片段上生效，不动中文字体。
+   字体文件由 pandoc 放在 EPUB/fonts/，本样式表在 EPUB/styles/。 */
+
+@font-face {
+  font-family: "KS Deva";
+  src: url("../fonts/NotoSansDevanagari-Regular.ttf");
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "KS Iast";
+  src: url("../fonts/NotoSerif-Regular.ttf");
+  font-weight: normal;
+}
+@font-face {
+  font-family: "KS Iast";
+  src: url("../fonts/NotoSerif-Bold.ttf");
+  font-weight: bold;
+}
+
+/* 天城体片段 */
+.sa { font-family: "KS Deva", "KS Iast", serif; }
+
+/* 含梵文变音符的拉丁转写片段 */
+.iast { font-family: "KS Iast", serif; }
+
+/* 代码块里若含天城体或变音符，走字体回退 */
+code, pre, kbd, samp { font-family: monospace, "KS Deva", "KS Iast"; }
+
+/* 名物注的返回标记弱化显示 */
+sup a { text-decoration: none; }
