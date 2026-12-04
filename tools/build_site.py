@@ -50,6 +50,13 @@ SECTION_IDS = {
     "译者附识": ("sec-translator", "译者附识"),
 }
 
+FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+<rect width="32" height="32" fill="#f7f3ea"/>
+<rect x="7" y="4.5" width="18" height="23" fill="none" stroke="#8a3d22" stroke-width="2"/>
+<path d="M11 11h10M11 16h10M11 21h6" stroke="#8a3d22" stroke-width="1.5" stroke-linecap="square"/>
+</svg>
+"""
+
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -195,6 +202,7 @@ def page(title, body, depth=0, desc="", cls="", extra_head=""):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:type" content="book">
+<link rel="icon" href="{p}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{p}assets/site.css">
 {extra_head}
 </head>
@@ -512,6 +520,7 @@ def main():
             shutil.copy(src, os.path.join(OUT, "assets", "fonts", fn))
 
     write(os.path.join(OUT, ".nojekyll"), "")
+    write(os.path.join(OUT, "favicon.svg"), FAVICON_SVG)
     write(os.path.join(OUT, "robots.txt"), "User-agent: *\nAllow: /\n")
     urls = ["index.html", "preface.html", "appendix.html", "full.html"] + \
            [f"ch/{c['cid']}.html" for c in chapters]
